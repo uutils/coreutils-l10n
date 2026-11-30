@@ -3,7 +3,20 @@ tr-error-missing-operand = brak operandu
 tr-error-write-error = błąd zapisu
 tr-about = Tłumaczy lub usuwa znaki.
 tr-usage = tr [OPCJA]... ZESTAW1 [ZESTAW2]
-tr-after-help = Tłumaczy, ściska i/lub usuwa znaki ze standardowego wejścia i zapisuje na standardowym wyjściu.
+tr-after-help =
+    Przetwarza znaki ze standardowego wejścia — zamieniając je, usuwając lub ograniczając ich liczbę — i zapisuje wynik na standardowe wyjście.
+
+    W ZESTAW1 i ZESTAW2 znaki oznaczają same siebie, z wyjątkiem:
+      \NNN       bajt o wartości ósemkowej NNN (od 1 do 3 cyfr)
+      \\ \a \b \f \n \r \t \v  odwrotny ukośnik oraz sekwencje sterujące C
+      a-z        znaki z zakresu od a do z
+    { "  [c*N]" }      znak c powtórzony N razy; jeśli N zaczyna się od 0, jest interpretowane jako liczba ósemkowa
+    { "  [c*]" }       w ZESTAW2: znak c powtarzany tyle razy, aby ZESTAW2 osiągnął długość ZESTAW1
+    { "  [:class:]" }  klasy znaków: alnum, alpha, blank, cntrl, digit, graph, lower, print, punct,
+                 space, upper, xdigit; przy zamianie znaków, w ZESTAW2 można użyć tylko klas lower i upper,
+                 odpowiadających tym samym pozycjom co w ZESTAW1
+    { "  [=c=]" }      znak c; nie może wystąpić w ZESTAW2 podczas operacji zamiany znaków
+    Jeśli ZESTAW2 jest krótszy od ZESTAW1, jest dopełniany swoim ostatnim znakiem; opcja -t powoduje natomiast skrócenie ZESTAW1.
 tr-help-complement = używa uzupełnienia ZESTAWU1
 tr-help-delete = usuwa znaki w ZESTAWIE1, nie tłumaczy
 tr-help-squeeze = zastępuje każdą sekwencję powtarzającego się znaku, która jest wymieniona w ostatnim określonym ZESTAWIE, pojedynczym wystąpieniem tego znaku
