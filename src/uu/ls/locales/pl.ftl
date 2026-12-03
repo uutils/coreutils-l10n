@@ -67,7 +67,7 @@ ls-help-ignore-pattern = nie wyświetla wpisów domniemanych pasujących do WZOR
 ls-help-ignore-backups = Ignoruje wpisy kończące się znakiem ~.
 ls-help-sort-by-field = Sortuje według „<pola>”: name, none (-U), time (-t), size (-S), extension (-X) lub width
 ls-help-sort-by-size = Sortuje według rozmiaru pliku, od największego.
-ls-help-sort-by-time = Sortuje według czasu modyfikacji ('mtime' w i-węźle), od najnowszego.
+ls-help-sort-by-time = Sortuje według czasu (zobacz --time; domyślnie mtime), od najnowszych.
 ls-help-sort-by-version = Naturalne sortowanie numerów (wersji) w nazwach plików.
 ls-help-sort-by-extension = Sortuje alfabetycznie według rozszerzenia wpisu.
 ls-help-sort-none =
@@ -162,3 +162,11 @@ ls-error-cannot-access-permission-denied = brak dostępu do { $path }: odmowa do
 ls-error-unrecognized-ls-colors-prefix = nierozpoznany prefiks: { $prefix }
 ls-error-unparsable-ls-colors = niemożliwa do przetworzenia wartość zmiennej środowiskowej LS_COLORS
 ls-error-cannot-access = brak dostępu do { $path }: { $error }
+ls-help-time-type =
+    Jeśli używany jest format długiej listy (np. -l, -o), wyświetlany jest czas odpowiadający typowi `<type>`.
+    W przypadku jawnego sortowania według czasu (--sort=time lub -t) albo gdy nie jest stosowany format długiej
+    listy, sortowanie odbywa się według typu `<type>` (od najnowszego).
+      czas dostępu (-u): atime, access, use
+      czas zmiany (-c): ctime, status
+      czas modyfikacji (domyślnie): mtime, modification
+      czas utworzenia: birth, creation
