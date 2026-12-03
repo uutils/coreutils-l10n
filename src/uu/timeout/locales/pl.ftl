@@ -20,3 +20,4 @@ timeout-after-help =
       127  jeśli POLECENIE nie zostanie znalezione
       137  jeśli POLECENIE (lub samo przekroczenie limitu czasu) zostanie wysłane, sygnał KILL (9) (128+9)
       -    w przeciwnym razie kod wyjścia POLECENIA
+timeout-error-failed-to-run-command = nie udało się uruchomić polecenia { $command }: { $error }
