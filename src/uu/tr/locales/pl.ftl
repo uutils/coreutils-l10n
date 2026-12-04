@@ -61,3 +61,4 @@ tr-diag-help-backwards-range = zakres rozciąga się od znaku niższego do wyżs
 tr-help-unbuffered = nie buforuj danych wyjściowych
 tr-error-char-repeat-in-set2-when-not-translating = konstrukcja [c*] może wystąpić w string2 tylko podczas tłumaczenia
 tr-error-equivalence-class-in-set2-when-translating = wyrażenia { "[" }=c=] nie mogą występować w string2 podczas tłumaczenia
+tr-error-read = { common-read-error }: { $error }
