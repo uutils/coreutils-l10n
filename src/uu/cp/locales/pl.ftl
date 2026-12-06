@@ -114,3 +114,4 @@ cp-error-relative-symlink-not-in-cwd = { $dest }: tworzenie relatywnych dowiąza
 cp-error-cannot-stat-context = nie można określić { $source }
 cp-error-failed-to-preserve-ownership = nie udało się zachować własności dla { $path }
 cp-error-cannot-create-directory = nie można utworzyć katalogu { $path }
+cp-error-cannot-make-both-links = nie można utworzyć zarówno twardych, jak i symbolicznych dowiązań
