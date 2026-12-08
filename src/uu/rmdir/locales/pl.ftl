@@ -6,3 +6,4 @@ rmdir-help-verbose = generowanie diagnostyki dla każdego przetworzonego katalog
 rmdir-error-symbolic-link-not-followed = nie udało się usunąć { $path }: nie śledzono dowiązania symbolicznego
 rmdir-error-failed-to-remove = nie udało się usunąć { $path }: { $err }
 rmdir-verbose-removing-directory = { $util_name }: usuwanie katalogu, { $path }
+rmdir-error-failed-to-remove-directory = nie udało się usunąć katalogu { $path }: { $err }
