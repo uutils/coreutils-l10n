@@ -7,3 +7,4 @@ tac-error-invalid-regex = nieprawidłowe wyrażenie regularne: { $error }
 tac-error-read-error = { $filename }: błąd odczytu: { $error }
 tac-error-write-error = nie udało się zapisać do stdout: { $error }
 tac-error-open-error = nie udało się otworzyć { $filename } do odczytu: { $error }
+tac-error-empty-separator = separator nie może być pusty
