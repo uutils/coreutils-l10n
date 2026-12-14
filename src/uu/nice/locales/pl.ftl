@@ -4,6 +4,6 @@ nice-about =
     -20 (najbardziej korzystny dla procesu) do 19 (najmniej korzystny dla procesu).
 nice-usage = nice [OPCJA] [POLECENIE [ARG]...]
 nice-error-command-required-with-adjustment = Należy wydać polecenie z korektą.
-nice-error-invalid-number = '{ $value }' nie jest prawidłową liczbą: { $error }
+nice-error-invalid-number = „{ $value }” nie jest liczbą całkowitą
 nice-warning-setpriority = { $util_name }: ostrzeżenie: setpriority: { $error }
 nice-help-adjustment = dodaje N do priorytetu (domyślnie 10)
