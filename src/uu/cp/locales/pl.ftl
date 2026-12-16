@@ -116,3 +116,4 @@ cp-error-failed-to-preserve-ownership = nie udało się zachować własności dl
 cp-error-cannot-create-directory = nie można utworzyć katalogu { $path }
 cp-error-cannot-make-both-links = nie można utworzyć zarówno twardych, jak i symbolicznych dowiązań
 cp-verbose-backup = (kopia zapasowa: { $backup })
+cp-error-multiple-target-directories = wskazano wiele katalogów docelowych
