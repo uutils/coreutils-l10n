@@ -61,3 +61,4 @@ install-error-target-dir-access = nie udało się uzyskać dostępu do { $path }
 install-error-target-stat = nie można określić { $path }: { $error }
 install-error-create-regular-file = nie można utworzyć zwykłego pliku { $path }: { $error }
 install-warning-context-ignored = ignorowanie --context; wymaga jądra z obsługą SELinux
+install-error-multiple-target-directories = wskazano wiele katalogów docelowych
