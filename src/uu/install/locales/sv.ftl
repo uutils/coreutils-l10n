@@ -19,7 +19,6 @@ install-help-preserve-context = bevara säkerhetskontexten
 install-help-context = ange säkerhetskontext för filer och kataloger
 install-help-default-context = ställ in SELinux-säkerhetskontexten för destinationsfilen och varje skapad katalog till standardtypen
 install-help-unprivileged = kräv inte utökade behörigheter för att ändra ägare, grupp eller filflaggor för destinationen
-
 # Error messages
 install-error-dir-needs-arg = { $util_name } med -d kräver minst ett argument.
 install-error-create-dir-failed = misslyckades med att skapa { $path }
@@ -55,15 +54,14 @@ install-error-missing-file-operand = saknad filoperand
 install-error-missing-destination-operand = saknad operand för destinationsfil efter '{ $path }'
 install-error-failed-to-remove = Misslyckades med att ta bort befintlig fil { $path }. Fel: { $error }
 install-error-will-not-overwrite-just-created = skriver inte över nyss skapade { $dest } med { $source }
-
 # Warning messages
 install-warning-context-ignored = ignorerar --context; den kräver en SELinux-aktiverad kärna
 install-warning-compare-ignored = Alternativet --compare (-C) ignoreras när du anger ett modus med icke-behörighetsbitar
 install-warning-no-strip-with-program = VARNING: ignorerar flaggan --strip-program eftersom flaggan -s inte angavs
-
 # Verbose output
 install-verbose-creating-directory = skapar katalog { $path }
 install-verbose-creating-directory-step = install: skapar katalog { $path }
 install-verbose-removed = tog bort { $path }
 install-verbose-backup = (säkerhetskopiering: { $backup })
 install-error-backing-up-destroy-source = säkerhetskopiering av { $dest } kan förstöra källan; { $source } kopierades inte
+install-error-multiple-target-directories = flera målkataloger angavs
