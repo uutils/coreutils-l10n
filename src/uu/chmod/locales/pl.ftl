@@ -35,3 +35,4 @@ chmod-error-changing-permissions = zmiana uprawnień { $file }: { $err }
 chmod-error-reference-stat = nie udało się uzyskać atrybutów { $file }: { $error }
 chmod-error-cannot-read-directory = nie można odczytać katalogu { $file }: { $err }
 chmod-verbose-could-not-be-accessed = nie można uzyskać dostępu do { $file }
+chmod-error-invalid-mode-operand = nieprawidłowy tryb: { $operand }
