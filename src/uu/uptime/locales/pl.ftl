@@ -57,3 +57,4 @@ uptime-format-pretty-day =
         [many] { $day } dni
        *[other] { $day } dni
     }
+uptime-help-output-format = wypisuje informacje jako FORMAT
