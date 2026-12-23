@@ -170,3 +170,4 @@ ls-help-time-type =
       czas zmiany (-c): ctime, status
       czas modyfikacji (domyślnie): mtime, modification
       czas utworzenia: birth, creation
+ls-help-output-format = Wypisuje zestawienie jako FORMAT.
