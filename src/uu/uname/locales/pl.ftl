@@ -22,3 +22,4 @@ uname-label-machine = Urządzenie: { $value }
 uname-label-processor = Procesor: { $value }
 uname-label-hardware-platform = Platforma sprzętowa: { $value }
 uname-label-os = System operacyjny: { $value }
+uname-help-output-format = wypisuje informacje jako FORMAT
