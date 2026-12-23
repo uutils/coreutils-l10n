@@ -113,3 +113,5 @@ date-error-format-missing-plus =
     opcja musi być ciągiem formatującym zaczynającym się od znaku '+'
 date-error-setting-date-not-supported-wasi = ustawianie daty nie jest obsługiwane przez WASI
 date-error-multiple-output-formats = określono wiele formatów wyjściowych
+date-help-output-format = wypisuje datę jako FORMAT
+date-error-json-out-of-range = nie można wypisać daty spoza zakresu lat od -9999 do 9999 jako JSON
