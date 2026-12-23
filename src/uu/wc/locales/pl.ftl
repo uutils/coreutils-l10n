@@ -31,3 +31,4 @@ wc-debug-hw-using = debugowanie: korzystanie z obsługi sprzętowej (funkcje: {
 wc-debug-hw-disabled-env = debugowanie: obsługa sprzętowa wyłączona przez środowisko
 wc-debug-hw-disabled-glibc = debugowanie: obsługa sprzętowa wyłączona przez GLIBC_TUNABLES ({ $features })
 wc-debug-hw-limited-glibc = debugowanie: obsługa sprzętowa ograniczona przez GLIBC_TUNABLES (wyłączone: { $disabled }; włączone: { $enabled })
+wc-help-output-format = wypisuje liczby jako FORMAT
