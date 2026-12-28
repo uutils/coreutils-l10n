@@ -36,3 +36,4 @@ chmod-error-reference-stat = nie udało się uzyskać atrybutów { $file }: { $e
 chmod-error-cannot-read-directory = nie można odczytać katalogu { $file }: { $err }
 chmod-verbose-could-not-be-accessed = nie można uzyskać dostępu do { $file }
 chmod-error-invalid-mode-operand = nieprawidłowy tryb: { $operand }
+chmod-error-cannot-dereference = nie można odwołać się do { $file }: { $error }
