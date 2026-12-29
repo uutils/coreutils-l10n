@@ -27,7 +27,7 @@ du-help-exclude-from = Dateien, die irgendeinem Muster in FILE entsprechen, auss
 du-help-time = Zeitpunkt der letzten Änderung einer Datei im Verzeichnis oder einem seiner Unterverzeichnisse anzeigen. Falls WORD angegeben wurde, Zeit als WORD statt der Änderungszeit anzeigen: atime, access, use, ctime, status, birth oder creation
 du-help-time-style = Zeiten im STYLE-Format anzeigen: full-iso, long-iso, iso, +FORMAT FORMAT wird wie von 'date' interpretiert
 du-error-invalid-max-depth = Ungültige Maximal-Tiefe { $depth }
-du-error-summarize-depth-conflict = Konflikte mit --max-depth={ $depth } werden zusammengefasst
+du-error-summarize-depth-conflict = Zusammenfassen (--summarize) steht im Konflikt mit --max-depth={ $depth }
 du-error-invalid-time-style =
     Ungültiges 'time style'-Argument { $style }
     Gültige Argumente sind:
@@ -77,3 +77,5 @@ du-after-help =
     { "*" } ersetzt eine beliebige Zeichenkette aus keinem, einem oder mehreren
       Zeichen
     { "{" }a,b{ "}" } ersetzt a oder b
+du-help-output-format = Gib die Ausgabe im FORMAT aus
+du-warning-summarize-same-as-depth-zero = Zusammenfassen (--summarize) entspricht --max-depth=0
