@@ -7,3 +7,4 @@ sum-help-bsd-compatible = Verwende den BSD-'sum'-Algorithmus mit 1K-Blöcken (Vo
 sum-help-sysv-compatible = Verwende den System-C-'sum'-Algorithmus mit 512-Byte-Blöcken
 sum-error-is-directory = { $name }: Ist ein Verzeichnis
 sum-error-no-such-file-or-directory = { $name }: Datei oder Verzeichnis nicht gefunden
+sum-error-not-a-directory = { $name }: Kein Verzeichnis
