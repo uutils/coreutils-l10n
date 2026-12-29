@@ -47,3 +47,4 @@ chcon-warning-circular-directory =
     Dies heisst höchstwahrscheinlich, dass das Dateisystem korrupt ist.
     BENACHRICHTIGEN SIE IHREN SYSTEMVERWALTER.
     Das folgende Verzeichnis ist Teil des Zyklus { $file }.
+chcon-error-write = Schreibfehler: { $error }
