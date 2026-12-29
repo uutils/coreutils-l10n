@@ -67,7 +67,7 @@ ls-help-ignore-pattern = Implizite Einträge, die dem Shell-MUSTER entsprechen, 
 ls-help-ignore-backups = Einträge, die auf ~ enden, ignorieren.
 ls-help-sort-by-field = Nach `<field>` sortieren: name, none (-U), time (-t), size (-S), extension (-X) oder width
 ls-help-sort-by-size = Nach Dateigröße sortieren, größte zuerst.
-ls-help-sort-by-time = Nach Änderungszeit (mtime im Inode) sortieren, neueste zuerst.
+ls-help-sort-by-time = Nach Zeit sortieren (siehe --time, Vorgabewert mtime), neueste zuerst.
 ls-help-sort-by-version = Natürliche Sortierung von (Versions-)Nummern in den Dateinamen.
 ls-help-sort-by-extension = Alphabetisch nach Dateierweiterung sortieren.
 ls-help-sort-none =
@@ -160,3 +160,12 @@ ls-error-invalid-tab-size = ungültige Tabulatorgröße: { $size }
 ls-error-cannot-access-permission-denied = kann nicht auf { $path } zugreifen: Zugriff verweigert
 ls-error-unrecognized-ls-colors-prefix = Präfix nicht erkannt: { $prefix }
 ls-error-unparsable-ls-colors = Wert der LS_COLORS Umgebungsvariable kann nicht interpretiert werden
+ls-error-cannot-access = Kann nicht auf { $path } zugreifen: { $error }
+ls-help-output-format = Gib die Liste in FORMAT aus.
+ls-help-time-type =
+    Wenn das Langformat (z. B. -l, -o) verwendet wird, die Zeit im `<type>` entsprechenden Format ausgeben.
+    Beim expliziten Sortieren nach Zeit (--sort=time oder -t) oder wenn kein Langformat verwendet wird, nach dem `<type>` sortieren (neueste zuerst).
+      Zugriffszeit (-u): atime, access, use
+      Metadaten-Änderungszeit (-c): ctime, status
+      Änderungszeit (Vorgabe): mtime, modification
+      Erstellungszeit: birth, creation
