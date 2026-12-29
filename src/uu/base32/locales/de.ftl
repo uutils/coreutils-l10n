@@ -46,3 +46,4 @@ base-common-read-error = Lesefehler: { $error }
 base-common-help-decode = Daten dekodieren
 base-common-help-ignore-garbage = Beim Dekodieren nicht-alphabetische Zeichen ignorieren
 base-common-help-wrap = Kodierte Zeilen nach COLS Zeichen umbrechen (Standard: { $default }, 0 zum Deaktivieren des Umbruchs)
+base-common-invalid-input = Ungültige Eingabe
