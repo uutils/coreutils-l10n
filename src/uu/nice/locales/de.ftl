@@ -1,5 +1,5 @@
 nice-usage = nice [OPTION] [BEFEHL [ARG]...]
-nice-error-invalid-number = "{ $value }" ist keine gültige Zahl: { $error }
+nice-error-invalid-number = "{ $value }" ist keine Ganzzahl
 nice-warning-setpriority = { $util_name }: Warnung: setpriority: { $error }
 nice-help-adjustment = Erhöhe den nice-Wert um N (standardmässig 10)
 nice-about =
