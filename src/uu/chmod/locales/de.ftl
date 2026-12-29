@@ -28,3 +28,12 @@ chmod-verbose-neither-changed = Weder die symbolische Verknüpfung '{ $file }' n
 chmod-verbose-mode-retained = Modus von '{ $file }' beibehalten als { $mode_octal } ({ $mode_display })
 chmod-verbose-failed-change = Ändern des Modus der Datei '{ $file }' von { $old_mode } ({ $old_mode_display }) auf { $new_mode } ({ $new_mode_display }) fehlgeschlagen
 chmod-verbose-mode-changed = Modus von '{ $file }' von { $old_mode } ({ $old_mode_display }) auf { $new_mode } ({ $new_mode_display }) geändert
+chmod-error-cannot-dereference = Kann { $file } nicht dereferenzieren: { $error }
+chmod-error-preserve-root-same-as =
+    Rekursives Bearbeiten von '{ $file }' (entspricht '/') ist gefährlich
+    chmod: Mit --no-preserve-root diese Sicherheitsmaßnahme außer Kraft setzen
+chmod-error-invalid-mode-operand = Ungültiger Modus: { $operand }
+chmod-error-cannot-read-directory = Kann das Verzeichnis { $file } nicht lesen: { $err }
+chmod-error-changing-permissions = Änderung der Berechtigungen von { $file }: { $err }
+chmod-error-reference-stat = Attribute von { $file } konnten nicht ermittelt werden: { $error }
+chmod-verbose-could-not-be-accessed = Kann nicht auf { $file } zugreifen
