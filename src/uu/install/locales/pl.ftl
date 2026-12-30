@@ -62,3 +62,4 @@ install-error-target-stat = nie można określić { $path }: { $error }
 install-error-create-regular-file = nie można utworzyć zwykłego pliku { $path }: { $error }
 install-warning-context-ignored = ignorowanie --context; wymaga jądra z obsługą SELinux
 install-error-multiple-target-directories = wskazano wiele katalogów docelowych
+install-error-restore-backup = nie można przywrócić { $dest } z { $backup }: { $error }
