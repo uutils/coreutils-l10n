@@ -52,7 +52,6 @@ du-error-invalid-time-style =
       - „long-iso”
       - „iso”
       - +FORMAT (np. +%H:%M) dla formatu w stylu 'date'
-    Zobacz '{ $help }', aby uzyskać więcej informacji.
 du-error-invalid-time-arg = argumenty 'birth' i 'creation' dla opcji --time nie są obsługiwane na tej platformie.
 du-error-invalid-glob = Nieprawidłowa składnia wykluczeń: { $error }
 du-error-cannot-read-directory = nie można odczytać katalogu { $path }
