@@ -32,3 +32,4 @@ truncate-error-value-too-large = Wartość jest zbyt duża dla określonego typu
 truncate-error-value-too-large-arg = { $arg }: wartość jest zbyt duża dla określonego typu danych
 truncate-error-io-block-mul-overflow = przepełnienie w blokach bajtów { $num } * { $factor }
 truncate-error-cannot-get-size = nie można uzyskać rozmiaru { $filename }
+truncate-error-failed-to-close = nie udało się zamknąć { $filename }
