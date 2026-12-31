@@ -39,7 +39,7 @@ basenc-help-z85 =
     beim Dekodieren muss die Eingabelänge ein Vielfaches von 5 sein
 basenc-help-base58 = Visuell eindeutige Base58-Kodierung
 basenc-error-missing-encoding-type = Fehlender Kodierungstyp
-base-common-extra-operand = Zusätzliches Argument: { $operand }
+base-common-extra-operand = Überzähliges Argument: { $operand }
 base-common-no-such-file = '{ $file }': Datei oder Verzeichnis nicht gefunden
 base-common-invalid-wrap-size = Ungültige Umbruchsgröße: { $size }
 base-common-read-error = Lesefehler: { $error }
