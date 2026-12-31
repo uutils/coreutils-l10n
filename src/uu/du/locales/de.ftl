@@ -35,7 +35,6 @@ du-error-invalid-time-style =
       - 'long-iso'
       - 'iso'
       - +FORMAT (z. B. +%H:%M) für ein 'date'-ähnliches Format
-    Siehe '{ $help }' für weitere Informationen.
 du-error-invalid-time-arg = Die --time-Argumente 'birth' und 'creation' werden von dieser Plattform nicht unterstützt.
 du-error-invalid-glob = Ungültige Ausschließ-Syntax: { $error }
 du-error-cannot-read-directory = Kann Verzeichnis { $path } nicht lesen
@@ -73,9 +72,10 @@ du-after-help =
 
     PATTERN erlaubt einige fortgeschrittene Ausschlüsse. Beispielsweise werden
     folgende Schreibweisen unterstützt:
-    ? ersetzt ein beliebiges Zeichen
-    { "*" } ersetzt eine beliebige Zeichenkette aus keinem, einem oder mehreren
+
+      - ? ersetzt ein beliebiges Zeichen
+      - { "*" } ersetzt eine beliebige Zeichenkette aus keinem, einem oder mehreren
       Zeichen
-    { "{" }a,b{ "}" } ersetzt a oder b
+      - { "{" }a,b{ "}" } ersetzt a oder b
 du-help-output-format = Gib die Ausgabe im FORMAT aus
 du-warning-summarize-same-as-depth-zero = Zusammenfassen (--summarize) entspricht --max-depth=0
