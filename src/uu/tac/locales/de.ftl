@@ -1,0 +1,10 @@
+tac-about = Schreibe jede Datei auf die Standardausgabe, beginnend bei der letzten Zeile.
+tac-usage = tac [OPTION]... [DATEI]...
+tac-help-before = Füge das Trennzeichen vorne statt hinten ein
+tac-help-regex = Die Sequenz als regulären Ausdruck interpretieren
+tac-help-separator = STRING als Trennzeichen anstelle eines Zeilenumbruchs verwenden
+tac-error-empty-separator = Das Trennzeichen darf nicht leer sein
+tac-error-invalid-regex = Ungültiger regulärer Ausdruck: { $error }
+tac-error-open-error = Öffnen von { $filename } mit Lesezugriff fehlgeschlagen: { $error }
+tac-error-read-error = { $filename }: Lesefehler: { $error }
+tac-error-write-error = Schreiben auf die Standardausgabe fehlgeschlagen: { $error }
