@@ -1,6 +1,4 @@
-install-about =
-    Kopiera KÄLLA till MÅL eller flera KÄLLA till den befintliga
-    KATALOGEN, samtidigt som behörigheter och ägare/grupp anges
+install-about = Kopiera KÄLLA till MÅL eller flera källor till den befintliga KATALOGEN och ange samtidigt behörigheter och ägare/grupp
 install-usage = install [FLAGGA]... [FIL]...
 install-help-ignored = ignorerad
 install-help-compare = jämför varje par av källfiler och destinationsfiler och ändra i vissa fall inte destinationen alls
@@ -9,7 +7,7 @@ install-help-create-leading = skapa alla inledande komponenter i MÅL utom den s
 install-help-group = ange gruppägarskap, i stället för processens nuvarande grupp
 install-help-mode = ställ in behörighetsläge (som i chmod), i stället för rwxr-xr-x
 install-help-owner = ange ägarskap (endast superanvändare)
-install-help-preserve-timestamps = applicera åtkomst-/ändringstider för källfiler på motsvarande destinationsfiler
+install-help-preserve-timestamps = Ge motsvarande destinationsfiler källfilernas åtkomst- och ändringstider
 install-help-strip = ta bort symboltabeller
 install-help-strip-program = program som används för att ta bort symboler från binärfiler
 install-help-target-directory = kopiera alla KÄLLA-argument till KATALOG
@@ -65,3 +63,4 @@ install-verbose-removed = tog bort { $path }
 install-verbose-backup = (säkerhetskopiering: { $backup })
 install-error-backing-up-destroy-source = säkerhetskopiering av { $dest } kan förstöra källan; { $source } kopierades inte
 install-error-multiple-target-directories = flera målkataloger angavs
+install-error-restore-backup = kan inte återställa { $dest } från { $backup }: { $error }
