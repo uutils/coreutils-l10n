@@ -35,3 +35,5 @@ chmod-error-changing-permissions = ändrar behörigheter för { $file }: { $err 
 chmod-error-reference-stat = det gick inte att hämta attribut för { $file }: { $error }
 chmod-error-cannot-read-directory = kan inte läsa katalogen { $file }: { $err }
 chmod-verbose-could-not-be-accessed = kunde inte komma åt { $file }
+chmod-error-invalid-mode-operand = ogiltigt läge: { $operand }
+chmod-error-cannot-dereference = kan inte följa { $file }: { $error }
