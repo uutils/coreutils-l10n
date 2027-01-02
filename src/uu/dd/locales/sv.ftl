@@ -11,14 +11,14 @@ dd-after-help =
       - conv=KONVERTERINGAR : en kommaseparerad lista med konverteringsflaggor eller av historiska skäl filflaggor.
       - count=N : sluta läsa indata efter N läsoperationer stora som ibs, i stället för att fortsätta till EOF. Se iflag=count_bytes om N byte föredras.
       - ibs=N : storleken på bufferten för läsning, standard är 512
-      - if=FIL : filen som används som indata. Om den inte anges används standard in
+      - if=FIL : filen som används som indata. Om den inte anges används standardindata
       - iflag=FLAGGOR : en kommaseparerad lista med indataflaggor som anger hur indatakällan behandlas. FLAGGOR kan vara någon av indataflaggorna eller de allmänna flaggorna nedan.
       - skip=N, eller iseek=N : hoppa över N poster stora som ibs i indata innan kopiering eller konvertering påbörjas. Se iflag=skip_bytes om N byte föredras.
       - obs=N : storleken på bufferten för skrivning, standard är 512
-      - of=FIL : filen som används som utdata. Om den inte anges används standard ut
+      - of=FIL : filen som används som utdata. Om den inte anges används standardutdata
       - oflag=FLAGGOR : en kommaseparerad lista med utdataflaggor som anger hur utdatakällan behandlas. FLAGGOR kan vara någon av utdataflaggorna eller de allmänna flaggorna nedan
       - seek=N, eller oseek=N : sök N poster stora som obs i utdata innan kopiering eller konvertering påbörjas. Se oflag=seek_bytes om N byte föredras
-      - status=NIVÅ : styr om volym och prestandastatistik skrivs till standard fel.
+      - status=NIVÅ : styr om volym och prestandastatistik skrivs till standardfel.
 
         När den inte anges skriver dd ut statistik när det är klart. Ett exempel följer.
 
@@ -45,7 +45,7 @@ dd-after-help =
       - lcase : konvertera från versaler till gemener.
       - block : för varje nyrad före storleken som anges av cbs=BYTE, ta bort nyraden och fyll med mellanslag upp till cbs. Rader längre än cbs kortas av.
       - unblock : för varje inmatningsblock med storleken som anges av cbs=BYTE, ta bort avslutande mellanslag och ersätt dem med ett nyradstecken.
-      - sparse : försök söka i utdata när ett block stort som obs enbart består av nollor.
+      - sparse : försök flytta positionen i utdata när ett block stort som obs enbart består av nollor.
       - swab : byt plats på varje intilliggande bytepar. Om antalet byte är udda utelämnas den sista byten.
       - sync : fyll varje block stort som ibs med nollor. Om block eller unblock anges fylls det i stället med mellanslag.
       - excl : utdatafilen måste skapas. Misslyckas om utdatafilen redan finns.
@@ -79,10 +79,10 @@ dd-after-help =
       - nofollow : följ inte symboliska länkar.
 dd-error-failed-to-open = kunde inte öppna { $path }
 dd-error-failed-to-seek = kunde inte söka i utdatafilen
-dd-error-io-error = I/O-fel
+dd-error-io-error = kunde inte positionera i utdatafilen
 dd-error-cannot-skip-offset = ”{ $file }”: kan inte hoppa till den angivna positionen
 dd-error-cannot-skip-invalid = ”{ $file }”: kan inte hoppa över: ogiltigt argument
-dd-error-cannot-seek-invalid = ”{ $output }”: kan inte söka: ogiltigt argument
+dd-error-cannot-seek-invalid = ”{ $output }”: kan inte flytta positionen: ogiltigt argument
 dd-error-not-directory = ställer in flaggor för ”{ $file }”: inte en katalog
 dd-error-unrecognized-operand = okänd operand ”{ $operand }”
 dd-error-multiple-format-table = kan inte kombinera två av { "{" }ascii,ebcdic,ibm{ "}" }
@@ -92,14 +92,14 @@ dd-error-multiple-excl = kan inte kombinera excl och nocreat
 dd-error-invalid-flag = ogiltig indataflagga: ”{ $flag }”
 dd-error-conv-flag-no-match = ogiltig konvertering: ”{ $flag }”
 dd-error-multiplier-parse-failure = ogiltigt tal: ”{ $input }”
-dd-error-multiplier-overflow = multiplikatorsträngen skulle ge ett överskridande på det aktuella systemet -> { $input }
+dd-error-multiplier-overflow = Multiplikatorsträngen skulle orsaka överskridande i det aktuella systemet -> { $input }
 dd-error-block-without-cbs = conv=block eller conv=unblock specificerad utan cbs=N
 dd-error-status-not-recognized = ogiltig statusnivå: ”{ $level }”
 dd-error-unimplemented = funktionen är inte implementerad på detta system -> { $feature }
 dd-error-bs-out-of-range = { $param }=N får inte plats i minnet
 dd-error-invalid-number = ogiltigt tal: ”{ $input }”
-dd-progress-records-in = { $complete }+{ $partial } poster in
-dd-progress-records-out = { $complete }+{ $partial } poster ut
+dd-progress-records-in = { $complete }+{ $partial } poster lästa
+dd-progress-records-out = { $complete }+{ $partial } poster skrivna
 dd-progress-truncated-record =
     { $count ->
         [one] { $count } avkortad post
@@ -111,10 +111,10 @@ dd-progress-bytes-copied-si = { $bytes } byte ({ $si }) kopierade, { $duration }
 dd-progress-bytes-copied-si-iec = { $bytes } byte ({ $si }, { $iec }) kopierade, { $duration } s, { $rate }/s
 dd-warning-zero-multiplier = { $zero } är en nollmultiplikator; använd { $alternative } om det var avsikten
 dd-warning-signal-handler = Intern dd-varning: kunde inte registrera signalhanteraren
-dd-standard-input = ”standard in”
-dd-standard-output = ”standard ut”
+dd-standard-input = ”standardindata”
+dd-standard-output = ”standardutdata”
 dd-error-failed-to-truncate = kunde inte korta av till { $size } byte i utdatafilen { $file }
-dd-error-failed-discard-cache = kunde inte tömma cache för: { $file }
+dd-error-failed-discard-cache = kunde inte tömma cachen för: { $file }
 dd-error-invalid-output-flag = ogiltig utdataflagga: ”{ $flag }”
 dd-diag-help-operand = en operand är NYCKEL=VÄRDE, som if=file bs=4k count=10
 dd-diag-label-conv = ingen känd konvertering
