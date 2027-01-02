@@ -6,8 +6,8 @@ chcon-usage =
     chcon [FLAGGA]... [-u ANVÄNDARE] [-r ROLL] [-l INTERVALL] [-t TYP] FIL...
     chcon [FLAGGA]... --reference=REFERENSFIL FIL...
 chcon-help-help = Skriv ut hjälpinformation.
-chcon-help-dereference = Påverka målet för varje symbolisk länk, standard, i stället för den symboliska länken själv.
-chcon-help-no-dereference = Påverka symboliska länkar i stället för deras refererade filer.
+chcon-help-dereference = Påverka målet för varje symbolisk länk i stället för själva länken (standard).
+chcon-help-no-dereference = Påverka symboliska länkar i stället för de filer som de pekar på.
 chcon-help-preserve-root = Utför inte rekursiva åtgärder på '/'.
 chcon-help-no-preserve-root = Behandla inte '/' särskilt (standard).
 chcon-help-reference = Använd säkerhetskontexten för REFERENSFIL i stället för ett angivet KONTEXT-värde.
