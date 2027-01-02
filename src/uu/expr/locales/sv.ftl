@@ -106,3 +106,4 @@ expr-error-match-utf8 = match stöder inte ogiltig UTF-8-kodning i { $arg }
 expr-diag-help-missing-argument = varje operator behöver ett värde på båda sidor
 expr-diag-help-unexpected-argument = skalet kan ha expanderat en operator. Omslut den med '{ "*" }' eller föregå den med { "\\*" }
 expr-diag-help-non-integer-argument = aritmetiska operatorer kräver heltal. Använd = eller { "!" }= för att jämföra strängar i stället
+expr-error-unexpected-closing-parenthesis = syntaxfel: oväntad ')'
