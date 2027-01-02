@@ -1,22 +1,22 @@
 base32-about =
-    Koda eller avkoda data och skriv ut till standardutdata.
-    Utan FIL, eller när FIL är -, läs från standardindata.
+    Koda eller avkoda data och skriv dem till standardutdata
+    Om FIL saknas eller är -, läses standardindata.
 
-    Data kodas enligt base32alfabetet i RFC 4648.
-    Vid avkodning kan indata innehålla radbrytningar utöver byte från det
-    formella base32alfabetet. Använd --ignore-garbage för att försöka
-    återställa data från andra byte som inte hör till alfabetet i den
-    kodade strömmen.
+    Data kodas enligt base32-alfabetet i RFC 4648.
+    Vid avkodning kan indata innehålla nyrader utöver
+    tecknen i det formella base32-alfabetet. Använd --ignore-garbage
+    för att försöka återhämta data från andra tecken
+    utanför alfabetet i den kodade strömmen.
 base32-usage = base32 [FLAGGA]... [FIL]
 base64-about =
-    Koda eller avkoda data och skriv ut till standardutdata.
-    Utan FIL, eller när FIL är -, läs från standardindata.
+    Koda eller avkoda data och skriv dem till standardutdata
+    Om FIL saknas eller är -, läses standardindata.
 
-    Data kodas enligt base64alfabetet i RFC 3548.
-    Vid avkodning kan indata innehålla radbrytningar utöver byte från det
-    formella base64alfabetet. Använd --ignore-garbage för att försöka
-    återställa data från andra byte som inte hör till alfabetet i den
-    kodade strömmen.
+    Data kodas enligt base64-alfabetet i RFC 3548.
+    Vid avkodning kan indata innehålla nyrader utöver
+    tecknen i det formella base64-alfabetet. Använd --ignore-garbage
+    för att försöka återhämta data från andra tecken
+    utanför alfabetet i den kodade strömmen.
 base-common-extra-operand = extra operand { $operand }
 base64-usage = base64 [FLAGGA]... [FIL]
 basenc-about =
@@ -44,6 +44,6 @@ base-common-invalid-wrap-size = ogiltig radbrytningslängd: { $size }
 base-common-read-error = läsfel: { $error }
 base-common-help-decode = avkoda data
 base-common-help-ignore-garbage = ignorera tecken som inte hör till alfabetet vid avkodning
-base-common-help-wrap = radbryt kodade rader efter KOLUMNER tecken (standard { $default }, 0 inaktiverar radbrytning)
+base-common-help-wrap = Vik kodade rader efter KOLUMNER tecken (standard { $default }, 0 stänger av radbrytning)
 basenc-help-base58 = visuellt otvetydig base58kodning
 base-common-invalid-input = ogiltiga indata
