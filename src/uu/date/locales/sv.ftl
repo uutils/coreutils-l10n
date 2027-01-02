@@ -81,22 +81,22 @@ date-help-iso-8601 =
     för datum och tid med angiven precision.
     Exempel: 2006-08-14T02:34:56-06:00
 date-help-rfc-email =
-    utdatadatum och tid i RFC 5322-format.
-    Exempel: mån, 14 aug 2006 02:34:56 -0600
+    skriv ut datum och tid i RFC 5322-format
+    Exempel: Mon, 14 Aug 2006 02:34:56 -0600
 date-help-rfc-3339 =
-    utdatadatum/tid i RFC 3339-format.
-    FMT='datum', 'sekunder' eller 'ns'
+    skriv ut datum och tid i RFC 3339-format
+    FMT='date', 'seconds' eller 'ns'
     för datum och tid med angiven precision.
     Exempel: 2006-08-14 02:34:56-06:00
 date-help-debug = anteckna det tolkade datumet och varna för tvivelaktig användning av standard-err
-date-help-reference = visa tidspunkten för den senaste ändringen för FILE
-date-help-set = ställ tiden till den beskriven av STRING
+date-help-reference = visa tidpunkten för den senaste ändringen av FIL
+date-help-set = ställ in tiden som anges av STRING
 date-help-set-macos = ställ tiden till den beskriven av STRING (inte tillgänglig på Mac ännu)
-date-help-set-redox = ställ tiden till den beskriven av STRING (inte tillgänglig på redox ännu)
+date-help-set-redox = ställ in tiden som anges av STRING (ännu inte tillgängligt på Redox)
 date-help-universal = skriv ut eller ställ in koordinerad universell tid (UTC)
 date-error-invalid-date = ogiltigt datum '{ $date }'
 date-error-invalid-format = ogiltigt format '{ $format }' ({ $error })
-date-error-expected-file-got-directory = fÃ¶rvÃ¤ntade fil, hÃ¤mtade katalogen '{ $path }'
+date-error-expected-file-got-directory = förväntade en fil, fick katalogen { $path }
 date-error-date-overflow = datumöverflöde '{ $date }'
 date-error-setting-date-not-supported-macos = macOS stöder inte datuminställning
 date-error-setting-date-not-supported-redox = Redox stöder inte datuminställning
@@ -105,11 +105,13 @@ date-help-resolution =
     skriv ut tillgänglig upplösning för tidsstämplar
     Exempel: 0.000000001
 date-error-setting-date-not-supported-wasi = det går inte att ange datum i WASI
-date-error-extra-operand = ytterligare operand { $operand }
+date-error-extra-operand = ytterligare operand '{ $operand }'
 date-error-write = skrivfel: { $error }
 date-error-format-modifier-width-too-large = formatmodifierarens bredd '{ $width }' är för stor för specifikationen '%{ $specifier }'
 date-error-format-missing-plus =
     argumentet '{ $arg }' saknar inledande '+';
     när en flagga används för att ange datum måste varje argument som inte är en flagga
     vara en formatsträng som börjar med '+'
-date-error-multiple-output-formats = multipla utformat angivna
+date-error-multiple-output-formats = flera utdataformat angavs
+date-help-output-format = skriv ut datumet i FORMAT
+date-error-json-out-of-range = kan inte skriva ut ett datum utanför åren -9999 till 9999 som JSON
